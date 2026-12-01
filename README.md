@@ -21,4 +21,6 @@ The original notebooks contain hard-coded Colab paths and one contains a Kaggle 
 
 ## Source materials
 
-Team capstone: V. Sathvika, Abdul Mannan Junaid, S. Abhi Ram, V. Akhila Reddy, K. Shivashanker Reddy. Preserve team attribution and obtain permission before public redistribution of recordings or reports.
+Obtain permission before public redistribution of recordings or reports.
+
+[Contributor credits](CONTRIBUTORS.md)
