@@ -24,3 +24,9 @@ The original notebooks contain hard-coded Colab paths and one contains a Kaggle 
 Obtain permission before public redistribution of recordings or reports.
 
 [Contributor credits](CONTRIBUTORS.md)
+
+## Visual execution results
+
+![Cough audio processing: recorded execution results](outputs/results.svg)
+
+Bronchitis recordings — not pneumonia classification. See [recorded metrics](outputs/recheck_results.json).
