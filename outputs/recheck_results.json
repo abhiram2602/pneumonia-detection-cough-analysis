@@ -1,0 +1,9 @@
+{
+  "scope": "Local archive audio pipeline rerun",
+  "files_found": 50,
+  "files_processed": 50,
+  "feature_dimensions": 62,
+  "errors": [],
+  "classification_accuracy": null,
+  "reason": "No labeled pneumonia-versus-normal dataset supplied"
+}
